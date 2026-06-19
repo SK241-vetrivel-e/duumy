@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#0D0D0D"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Settings"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="40dp" />
+
+    <EditText
+        android:id="@+id/etThreshold"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0.55"
+        android:inputType="numberDecimal"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#BBBBBB"
+        android:textSize="20sp"
+        android:background="#222222"
+        android:padding="16dp"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnSaveThreshold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Save Threshold"
+        android:layout_marginBottom="24dp" />
+    <Button
+        android:id="@+id/btnHistory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="View History"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:id="@+id/tvPersons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total Persons = 3"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:background="#222222"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvImages"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total Images = 164"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:background="#222222"
+        android:padding="16dp" />
+
+</LinearLayout>
